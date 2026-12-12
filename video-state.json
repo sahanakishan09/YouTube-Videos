@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "historyId": "11879c99-56db-4a7c-b77c-446e5c9e5800",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "0bb2fdb2a3a565a7053ca5869ba1072ba9b43a6d59ce54580a4a14a33133cb1b",
+      "content": "C:\\Users\\Sahana K\\.cache\\hyperframes\\history\\11879c99-56db-4a7c-b77c-446e5c9e5800\\blobs\\0b\\0bb2fdb2a3a565a7053ca5869ba1072ba9b43a6d59ce54580a4a14a33133cb1b"
+    },
+    "meme-brain-boost.jpg": {
+      "hash": "1184f9fd924488237c79a49643f0d79e224ea389c0b1c23a8b2ed7a34f11f31b",
+      "content": "C:\\Users\\Sahana K\\.cache\\hyperframes\\history\\11879c99-56db-4a7c-b77c-446e5c9e5800\\blobs\\11\\1184f9fd924488237c79a49643f0d79e224ea389c0b1c23a8b2ed7a34f11f31b"
+    },
+    "meme-no-ai.jpg": {
+      "hash": "0809039a3ceda09b1521620a255d48cf17db82debd270ccff3c4937905f94e72",
+      "content": "C:\\Users\\Sahana K\\.cache\\hyperframes\\history\\11879c99-56db-4a7c-b77c-446e5c9e5800\\blobs\\08\\0809039a3ceda09b1521620a255d48cf17db82debd270ccff3c4937905f94e72"
+    },
+    "meme-recall.jpg": {
+      "hash": "3e76e45a2af7152d2de46fcb0876f04931cfc89ee182b7070f55a970b09763fd",
+      "content": "C:\\Users\\Sahana K\\.cache\\hyperframes\\history\\11879c99-56db-4a7c-b77c-446e5c9e5800\\blobs\\3e\\3e76e45a2af7152d2de46fcb0876f04931cfc89ee182b7070f55a970b09763fd"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "528444b6-e344-42fc-a842-d35f2550ed15",
+      "completedAt": 1797054667220,
+      "output": "C:\\Users\\Sahana K\\Desktop\\Nvidia Collapse\\research paper\\read-the-papers-ep01.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
